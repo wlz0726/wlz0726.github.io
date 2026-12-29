@@ -6,33 +6,21 @@ type: about
 
 ## 关于我
 
-**Lizhong Wang（王理中）**
+Hi 你好，我叫王理中，师从刘建全教授和邱强教授，2012年至今从事群体基因组学和生物信息学相关科学研究工作。2016年6月在兰州大学（草地农业生态系统国家重点实验室）获得博士学位并加入华大基因，2018年5月加入 WeGene。
 
-- 生物信息学研究者
-- 编程爱好者
-- 终身学习者
-- **Publications**: [查看论文列表](/publications/)
+主要擅长利用群体遗传学原理和计算模拟方法，解读动植物和人群体的遗传结构、基因交流与迁徙、群体历史和自然/人工选择过程的遗传变化等。以第一作者身份在 Nature Communications、Molecular Biology and Evolution、GigaScience、BMC Evolutionary Biology 等专业期刊发表多篇 SCI 论文，引用超过600次。
 
-## 研究方向
+博士期间主要研究包括：我国高原特有家畜牦牛（基因组）的驯化、野生与家养牦牛拷贝数变异、遗传多样性差异和重要农艺性状鉴定、牦牛高海拔极端环境适应的遗传学机制、欧洲野牛基因组遗传特征及濒危物种保护、比较转录组相关工作（塔黄、沙蜥），同时参与了人类/山羊/绵羊/黄牛/盲鼹鼠等多个群体基因组项目。
 
-- 群体遗传学
-- 基因组学
-- 生物信息学算法
+## Publications
 
-## 技术栈
-
-- **编程语言**：Perl、Python、R
-- **工具**：Linux/Unix、Git、Docker
-
-## 关于本站
-
-- 生物信息学学习笔记
-- 编程技巧分享
-- 科研工具推荐
-- 生活随笔
+[查看论文列表](/publications/)
 
 ## 联系方式
 
+- **Email**: `wanglizhong0726<at>126.com`
 - **GitHub**: [wlz0726](https://github.com/wlz0726)
-- **微博**: @samr
 - **知乎**: [wanglzh](https://www.zhihu.com/people/wanglzh)
+- **微博**: [@samr](http://weibo.com/samr)
+- **LinkedIn**: [wlz0726](https://www.linkedin.com/in/wlz0726/)
+- **喜马拉雅**: [个人主页](https://www.ximalaya.com/zhubo/59725165/)
