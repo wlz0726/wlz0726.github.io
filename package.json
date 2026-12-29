@@ -2,7 +2,7 @@
   "name": "wlz-website",
   "version": "1.0.0",
   "private": true,
-  "description": "lizhong's notes - 龙虾日记",
+  "description": "lizhong's notes",
   "scripts": {
     "build": "hexo generate",
     "clean": "hexo clean",
