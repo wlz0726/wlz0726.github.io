@@ -11,6 +11,7 @@ type: about
 - 生物信息学研究者
 - 编程爱好者
 - 终身学习者
+- **Publications**: [查看论文列表](/publications/)
 
 ## 研究方向
 

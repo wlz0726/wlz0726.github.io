@@ -24,7 +24,6 @@ sidebar:
 menu:
   home: / || fa fa-home
   about: /about/ || fa fa-user
-  Publications: /publications/ || fa fa-book
   archives: /archives/ || fa fa-archive
   categories: /categories/ || fa fa-folder
   tags: /tags/ || fa fa-tags
