@@ -31,7 +31,8 @@ layout: page
 ### 2026
 
 - **Genomic insights into the population history of fat-tailed sheep and identification of two mutations that contribute to fat tail adipogenesis.** Meilin Jin, Gang Liu, Enmin Liu, **Lizhong Wang**, et al. *Journal of Advanced Research*. 2026;80:725–741. [DOI](https://doi.org/10.1016/j.jare.2025.05.011).
-- **Multi-ancestry genome-wide association analyses of refractive error augment genetic discovery and polygenic prediction.** Feifei Cheng, Xiaoxi Liu, Hao Mi, **Lizhong Wang**, et al. *Nature Genetics*. 2026;58(5):1030–1039. [DOI](https://doi.org/10.1038/s41588-026-02576-0).
+- **Multi-ancestry genome-wide association analyses of refractive error augment genetic discovery and polygenic prediction.** Feifei Cheng, Xiaoxi Liu, Hao Mi, **Lizhong Wang**, et al. *Nature Genetics*. 2026;58(5):1030–1039. [DOI](https://doi.org/10.1038/s41588-026-02576-0). (co-first author)
+- **Genome-wide association study of 448,558 East Asians reveals ancestry-specific and shared genetic architecture of educational attainment.** Ruilei Ma, Keiko Hikino, Takahisa Kawaguchi, et al. (including **Lizhong Wang**). *Vita*. 2026. [DOI](https://doi.org/10.15302/vita.2026.11.0089).
 
 ### 2024
 
