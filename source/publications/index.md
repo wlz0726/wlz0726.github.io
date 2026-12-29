@@ -6,6 +6,8 @@ layout: page
 
 [Google Scholar](https://scholar.google.com/citations?user=rrBnDBQAAAAJ&hl=zh-CN) · Citations: **2,209** · h-index: **13** · i10-index: **16**（截至 2026-12-29）
 
+> Restored from the original Publications page (updated through December 2018) and expanded with the complete Google Scholar record.
+
 ## Research Interests
 
 - Population Genomics / 群体基因组学
@@ -13,9 +15,18 @@ layout: page
 - GWAS / 全基因组关联分析
 - Complex Traits / 复杂性状
 
-## Publications
+## Selected Publications
 
-*Listed in reverse chronological order. Author annotations are based on original publication records.*
+*\* Equal contribution in authorship. Impact factors are those shown in the original list.*
+
+- Mei C*, Wang H*, Liao Q*, Wang L*, et al. **Genetic architecture and selection of Chinese cattle revealed by whole genome resequencing.** *Molecular Biology and Evolution*. 2018;35(3):688–699. (2018 IF 14.797). [DOI](https://doi.org/10.1093/molbev/msx322).
+- Wang K*, Wang L*, Lenstra JA*, Jian J*, et al. **The genome sequence of the wisent (Bison bonasus).** *GigaScience*. 2017;6(4):gix016. (2017 IF 7.267). [DOI](https://doi.org/10.1093/gigascience/gix016).
+- Liang C*, Wang L*, Wu X, et al. **Genome-wide association study identifies loci for the Polled phenotype in yak.** *PLoS ONE*. 2016;11(7):e0158642. (2016 IF 2.806). [DOI](https://doi.org/10.1371/journal.pone.0158642).
+- Qiu Q*, Wang L*, Wang K*, Yang Y*, et al. **Yak whole-genome resequencing reveals domestication signatures and prehistoric population expansions.** *Nature Communications*. 2015;6:10283. (2015 IF 11.329). [DOI](https://doi.org/10.1038/ncomms10283).
+- Yang Y*, Wang L*, Han J, et al. **Comparative transcriptomic analysis revealed adaptation mechanism of Phrynocephalus erythrurus, the highest altitude Lizard living in the Qinghai-Tibet Plateau.** *BMC Evolutionary Biology*. 2015;15:101. (2015 IF 3.406). [DOI](https://doi.org/10.1186/s12862-015-0371-8).
+- Wang L, Zhou H, Han J, et al. **Genome-scale transcriptome analysis of the alpine “glasshouse” plant Rheum nobile (Polygonaceae) with special translucent bracts.** *PLoS ONE*. 2014;9(10):e110712. (2014 IF 3.234). [DOI](https://doi.org/10.1371/journal.pone.0110712).
+
+## Additional Publications
 
 ### 2026
 
@@ -42,33 +53,12 @@ layout: page
 
 - **Direct-to-consumer genetic testing in China and its role in GWAS discovery and replication.** Kang Kang, Xue Sun, **Lizhong Wang**, et al. *Quantitative Biology*. 2021;9(2):201–215. [DOI](https://doi.org/10.1007/s40484-020-0209-2).
 
-### 2018
+### Earlier list (up to December 2018)
 
-- **Genetic architecture and selection of Chinese cattle revealed by whole genome resequencing.** Chugang Mei, Hongcheng Wang, Qijun Liao, **Lizhong Wang**, et al. *Molecular Biology and Evolution*. 2018;35(3):688–699. [DOI](https://doi.org/10.1093/molbev/msx322). (co-first author)
-
-### 2017
-
-- **The genome sequence of the wisent (Bison bonasus).** Kun Wang, **Lizhong Wang**, Johannes Arjen Lenstra, et al. *GigaScience*. 2017;6(4):1–5. [DOI](https://doi.org/10.1093/gigascience/gix016). (co-first author)
-
-### 2016
-
-- **Genome-wide patterns of copy number variation in the Chinese yak genome.** Xiao Zhang, Kun Wang, **Lizhong Wang**, et al. *BMC Genomics*. 2016;17(1):379. [DOI](https://doi.org/10.1186/s12864-016-2702-6).
-- **Different gene expressions between cattle and yak provide insights into high-altitude adaptation.** K. Wang, Yongzhi Peter Yang, **Lizhong Wang**, et al. *Animal Genetics*. 2016;47(1):28–35. [DOI](https://doi.org/10.1111/age.12377).
-- **Genome-wide association study identifies loci for the polled phenotype in yak.** Chunnian Liang, **Lizhong Wang**, Xiaoyun Wu, et al. *PLoS ONE*. 2016;11(7):e0158642. [DOI](https://doi.org/10.1371/journal.pone.0158642). (co-first author)
-
-### 2015
-
-- **Yak whole-genome resequencing reveals domestication signatures and prehistoric population expansions.** Qiang Qiu, **Lizhong Wang**, Kun Wang, et al. *Nature Communications*. 2015;6(1):10283. [DOI](https://doi.org/10.1038/ncomms10283). (co-first author)
-- **Comparative transcriptomic analysis revealed adaptation mechanism of Phrynocephalus erythrurus, the highest altitude Lizard living in the Qinghai-Tibet Plateau.** Yongzhi Peter Yang, **Lizhong Wang**, Jin Han, et al. *BMC Evolutionary Biology*. 2015;15(1):101. [DOI](https://doi.org/10.1186/s12862-015-0371-8). (co-first author)
-
-### 2014
-
-- **Genome-wide variation within and between wild and domestic yak.** Kun Wang, Quanjun Hu, Hui Ma, **Lizhong Wang**, et al. *Molecular Ecology Resources*. 2014;14(4):794–801. [DOI](https://doi.org/10.1111/1755-0998.12226).
-- **Genome-Scale Transcriptome Analysis of the Alpine “Glasshouse” Plant Rheum nobile (Polygonaceae) with Special Translucent Bracts.** **Lizhong Wang**, Haihong Zhou, Jin Han, Richard Ian Milne, Mingyu Wang, Bingbing Liu. *PLoS ONE*. 2014;9(10):e110712. [DOI](https://doi.org/10.1371/journal.pone.0110712). (first author)
-
-### 2012
-
-- **The yak genome and adaptation to life at high altitude.** Qiang Qiu, Guojie Zhang, Tao Ma, et al. (including **Lizhong Wang**). *Nature Genetics*. 2012;44(8):946–949. [DOI](https://doi.org/10.1038/ng.2343).
+- Zhang X, Wang K, Wang L, et al. **Genome-wide patterns of copy number variation in the Chinese yak genome.** *BMC Genomics*. 2016;17(1):379. (2016 IF 3.729). [DOI](https://doi.org/10.1186/s12864-016-2702-6).
+- Wang K, Yang Y, Wang L, et al. **Different gene expressions between cattle and yak provide insights into high-altitude adaptation.** *Animal Genetics*. 2016;47(1):28–35. (2016 IF 1.815). [DOI](https://doi.org/10.1111/age.12377).
+- Wang K, Hu Q, Ma H, Wang L, et al. **Genome-wide variation within and between wild and domestic yak.** *Molecular Ecology Resources*. 2014;14(4):794–801. (2013 IF 3.712). [DOI](https://doi.org/10.1111/1755-0998.12226).
+- Qiu Q, Zhang G, Ma T, Qian W, Wang J, Ye Z, …, Wang L, et al. **The yak genome and adaptation to life at high altitude.** *Nature Genetics*. 2012;44(8):946–949. (2012 IF 35.209). [DOI](https://doi.org/10.1038/ng.2343).
 
 ## Collaboration
 
