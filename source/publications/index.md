@@ -6,7 +6,7 @@ layout: page
 
 [Google Scholar](https://scholar.google.com/citations?user=rrBnDBQAAAAJ&hl=zh-CN) · Citations: **2,209** · h-index: **13** · i10-index: **16**（截至 2026-12-29）
 
-> Restored from the original Publications page (updated through December 2018) and expanded with the complete Google Scholar record.
+> Restored from the original Publications page (updated through December 2018) and expanded with Google Scholar and subsequently identified publications.
 
 ## Research Interests
 
@@ -17,8 +17,9 @@ layout: page
 
 ## Selected Publications
 
-*\* Equal contribution in authorship. Impact factors are those shown in the original list.*
+*First author or co-first author publications. \* Equal contribution in authorship. Impact factors are those shown in the original list.*
 
+- Cheng F, Liu X, Mi H, Wang L, et al. **Multi-ancestry genome-wide association analyses of refractive error augment genetic discovery and polygenic prediction.** *Nature Genetics*. 2026;58(5):1030–1039. [DOI](https://doi.org/10.1038/s41588-026-02576-0). (co-first author)
 - Mei C*, Wang H*, Liao Q*, Wang L*, et al. **Genetic architecture and selection of Chinese cattle revealed by whole genome resequencing.** *Molecular Biology and Evolution*. 2018;35(3):688–699. (2018 IF 14.797). [DOI](https://doi.org/10.1093/molbev/msx322).
 - Wang K*, Wang L*, Lenstra JA*, Jian J*, et al. **The genome sequence of the wisent (Bison bonasus).** *GigaScience*. 2017;6(4):gix016. (2017 IF 7.267). [DOI](https://doi.org/10.1093/gigascience/gix016).
 - Liang C*, Wang L*, Wu X, et al. **Genome-wide association study identifies loci for the Polled phenotype in yak.** *PLoS ONE*. 2016;11(7):e0158642. (2016 IF 2.806). [DOI](https://doi.org/10.1371/journal.pone.0158642).
@@ -26,12 +27,13 @@ layout: page
 - Yang Y*, Wang L*, Han J, et al. **Comparative transcriptomic analysis revealed adaptation mechanism of Phrynocephalus erythrurus, the highest altitude Lizard living in the Qinghai-Tibet Plateau.** *BMC Evolutionary Biology*. 2015;15:101. (2015 IF 3.406). [DOI](https://doi.org/10.1186/s12862-015-0371-8).
 - Wang L, Zhou H, Han J, et al. **Genome-scale transcriptome analysis of the alpine “glasshouse” plant Rheum nobile (Polygonaceae) with special translucent bracts.** *PLoS ONE*. 2014;9(10):e110712. (2014 IF 3.234). [DOI](https://doi.org/10.1371/journal.pone.0110712).
 
-## Additional Publications
+## Other Publications
+
+*Contributing or co-author publications.*
 
 ### 2026
 
 - **Genomic insights into the population history of fat-tailed sheep and identification of two mutations that contribute to fat tail adipogenesis.** Meilin Jin, Gang Liu, Enmin Liu, **Lizhong Wang**, et al. *Journal of Advanced Research*. 2026;80:725–741. [DOI](https://doi.org/10.1016/j.jare.2025.05.011).
-- **Multi-ancestry genome-wide association analyses of refractive error augment genetic discovery and polygenic prediction.** Feifei Cheng, Xiaoxi Liu, Hao Mi, **Lizhong Wang**, et al. *Nature Genetics*. 2026;58(5):1030–1039. [DOI](https://doi.org/10.1038/s41588-026-02576-0). (co-first author)
 - **Genome-wide association study of 448,558 East Asians reveals ancestry-specific and shared genetic architecture of educational attainment.** Ruilei Ma, Keiko Hikino, Takahisa Kawaguchi, et al. (including **Lizhong Wang**). *Vita*. 2026. [DOI](https://doi.org/10.15302/vita.2026.11.0089).
 
 ### 2024
