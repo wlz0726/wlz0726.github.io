@@ -10,18 +10,18 @@ layout: page
 
 ## Selected Publications
 
-*First author or co-first author publications. \* Equal contribution in authorship. Impact factors are those shown in the original list.*
+**Note:** Names marked with \* are first or co-first authors. Impact factors are those shown in the original list.
 
-- Cheng F, Liu X, Mi H, Wang L, et al. **Multi-ancestry genome-wide association analyses of refractive error augment genetic discovery and polygenic prediction.** *Nature Genetics*. 2026;58(5):1030–1039. [DOI](https://doi.org/10.1038/s41588-026-02576-0). (co-first author)
-- Gan Y*, Wang L*, Schwarzer R, Chen G, Hu Y. **Eating healthy under work stress: A gene stress interaction model.** *Health Psychology*. 2023;42(7):425–434. [DOI](https://doi.org/10.1037/hea0001296). (co-first author)
-- Chen Y*, Wang L*, Jiang D, et al. **Vulnerability to early stressful life events: The moderating role of HOMER1 gene in the gene × environment interaction.** *European Journal of Developmental Psychology*. 2023;20(1):1–23. [DOI](https://doi.org/10.1080/17405629.2021.2011717). (co-first author)
-- Li B*, Cai X*, Wang L*, et al. **A GWAS Finds Variants at 2p21 Associated with Self-Reported Sensitive Skin in the Han Chinese Population.** *Journal of Investigative Dermatology*. 2022;142(1):243–247.e9. [DOI](https://doi.org/10.1016/j.jid.2021.04.021). (co-first author)
-- Mei C*, Wang H*, Liao Q*, Wang L*, et al. **Genetic architecture and selection of Chinese cattle revealed by whole genome resequencing.** *Molecular Biology and Evolution*. 2018;35(3):688–699. (2018 IF 14.797). [DOI](https://doi.org/10.1093/molbev/msx322).
-- Wang K*, Wang L*, Lenstra JA*, Jian J*, et al. **The genome sequence of the wisent (Bison bonasus).** *GigaScience*. 2017;6(4):gix016. (2017 IF 7.267). [DOI](https://doi.org/10.1093/gigascience/gix016).
-- Liang C*, Wang L*, Wu X, et al. **Genome-wide association study identifies loci for the Polled phenotype in yak.** *PLoS ONE*. 2016;11(7):e0158642. (2016 IF 2.806). [DOI](https://doi.org/10.1371/journal.pone.0158642).
-- Qiu Q*, Wang L*, Wang K*, Yang Y*, et al. **Yak whole-genome resequencing reveals domestication signatures and prehistoric population expansions.** *Nature Communications*. 2015;6:10283. (2015 IF 11.329). [DOI](https://doi.org/10.1038/ncomms10283).
-- Yang Y*, Wang L*, Han J, et al. **Comparative transcriptomic analysis revealed adaptation mechanism of Phrynocephalus erythrurus, the highest altitude Lizard living in the Qinghai-Tibet Plateau.** *BMC Evolutionary Biology*. 2015;15:101. (2015 IF 3.406). [DOI](https://doi.org/10.1186/s12862-015-0371-8).
-- Wang L, Zhou H, Han J, et al. **Genome-scale transcriptome analysis of the alpine “glasshouse” plant Rheum nobile (Polygonaceae) with special translucent bracts.** *PLoS ONE*. 2014;9(10):e110712. (2014 IF 3.234). [DOI](https://doi.org/10.1371/journal.pone.0110712).
+- **Cheng F\***, **Liu X\***, **Mi H\***, **Wang L\***, et al. **Multi-ancestry genome-wide association analyses of refractive error augment genetic discovery and polygenic prediction.** *Nature Genetics*. 2026;58(5):1030–1039. [DOI](https://doi.org/10.1038/s41588-026-02576-0).
+- **Gan Y\***, **Wang L\***, Schwarzer R, Chen G, Hu Y. **Eating healthy under work stress: A gene stress interaction model.** *Health Psychology*. 2023;42(7):425–434. [DOI](https://doi.org/10.1037/hea0001296).
+- **Chen Y\***, **Wang L\***, Jiang D, et al. **Vulnerability to early stressful life events: The moderating role of HOMER1 gene in the gene × environment interaction.** *European Journal of Developmental Psychology*. 2023;20(1):1–23. [DOI](https://doi.org/10.1080/17405629.2021.2011717).
+- **Li B\***, **Cai X\***, **Wang L\***, et al. **A GWAS Finds Variants at 2p21 Associated with Self-Reported Sensitive Skin in the Han Chinese Population.** *Journal of Investigative Dermatology*. 2022;142(1):243–247.e9. [DOI](https://doi.org/10.1016/j.jid.2021.04.021).
+- **Mei C\***, **Wang H\***, **Liao Q\***, **Wang L\***, et al. **Genetic architecture and selection of Chinese cattle revealed by whole genome resequencing.** *Molecular Biology and Evolution*. 2018;35(3):688–699. (2018 IF 14.797). [DOI](https://doi.org/10.1093/molbev/msx322).
+- **Wang K\***, **Wang L\***, **Lenstra JA\***, **Jian J\***, et al. **The genome sequence of the wisent (Bison bonasus).** *GigaScience*. 2017;6(4):gix016. (2017 IF 7.267). [DOI](https://doi.org/10.1093/gigascience/gix016).
+- **Liang C\***, **Wang L\***, Wu X, et al. **Genome-wide association study identifies loci for the Polled phenotype in yak.** *PLoS ONE*. 2016;11(7):e0158642. (2016 IF 2.806). [DOI](https://doi.org/10.1371/journal.pone.0158642).
+- **Qiu Q\***, **Wang L\***, **Wang K\***, **Yang Y\***, et al. **Yak whole-genome resequencing reveals domestication signatures and prehistoric population expansions.** *Nature Communications*. 2015;6:10283. (2015 IF 11.329). [DOI](https://doi.org/10.1038/ncomms10283).
+- **Yang Y\***, **Wang L\***, Han J, et al. **Comparative transcriptomic analysis revealed adaptation mechanism of Phrynocephalus erythrurus, the highest altitude Lizard living in the Qinghai-Tibet Plateau.** *BMC Evolutionary Biology*. 2015;15:101. (2015 IF 3.406). [DOI](https://doi.org/10.1186/s12862-015-0371-8).
+- **Wang L\***, Zhou H, Han J, et al. **Genome-scale transcriptome analysis of the alpine “glasshouse” plant Rheum nobile (Polygonaceae) with special translucent bracts.** *PLoS ONE*. 2014;9(10):e110712. (2014 IF 3.234). [DOI](https://doi.org/10.1371/journal.pone.0110712).
 
 ## Other Publications
 
